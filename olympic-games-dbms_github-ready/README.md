@@ -1,45 +1,44 @@
-# Olympic Games DBMS (Solo Project)
+# Olympic Games Relational Database System
 
-A relational database system modelling Olympic Games data across **countries, teams, athletes, coaches, venues, events, and medals**.
+A fully normalised relational database designed to manage Olympic Games data across countries, athletes, teams, events, venues, and medals.
 
-This project demonstrates:
-- **ER modelling** and **normalised relational design**
-- **Primary/foreign keys** and referential integrity constraints
-- **Triggers / stored procedures** for validation and workflow automation
-- **SQL analytics queries** (joins, aggregation, filtering)
+This project focuses on **database architecture, data integrity, and analytical querying**, not just table creation.
 
-## Schema Overview
-Tables include:
-- `Country`, `Teams`, `Athletes`, `Coach`
-- `Venues`, `Events`, `Medals`
-- `Total_Medals`, `Collected`
+---
 
-## How to run (MySQL / MariaDB)
-1. Create an empty database:
-   ```sql
-   CREATE DATABASE olympics;
-   USE olympics;
-   ```
-2. Create tables:
-   ```sql
-   SOURCE schema.sql;
-   ```
-3. Load sample data:
-   ```sql
-   SOURCE seed.sql;
-   ```
-4. Run analytical queries:
-   ```sql
-   SOURCE queries.sql;
-   ```
+## Database Architecture (ER Design)
 
-## Key Features
-- **Procedures:** see `procedures.sql` for stored procedures (e.g., assigning coach to team with validation)
-- **Queries:** see `queries.sql` for sample analytical questions and SQL solutions
+![ER Diagram](images/PICS/DESC%20Country.png)
 
-## Notes
-This repository contains a **sanitised** version of the original university submission (personal identifiers removed).
+The schema is designed using ER modelling principles and translated into a normalised relational structure with strict referential integrity.
 
+---
 
-## Screenshots
-A few query/procedure outputs and table descriptions are provided in `images/`.
+## What this project demonstrates
+
+- ER → Relational schema translation
+- Normalisation and entity relationship design
+- Primary & foreign key enforcement
+- Stored procedures and triggers for validation
+- Analytical SQL queries using joins, grouping, and filtering
+- Clean project structure and reproducible setup
+
+---
+
+## Project Structure
+
+| File | Purpose |
+|-----|---------|
+| `schema.sql` | Complete database schema |
+| `seed.sql` | Sample data for testing |
+| `queries.sql` | Analytical SQL queries |
+| `procedures.sql` | Stored procedures and validation logic |
+| `images/` | Output screenshots and ER design |
+
+---
+
+## Setup (MySQL / MariaDB)
+
+```sql
+CREATE DATABASE olympics_db;
+USE olympics_db;
